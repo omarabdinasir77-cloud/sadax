@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Outer oval border -->
+  <ellipse cx="100" cy="100" rx="92" ry="88" fill="none" stroke="#1a1610" stroke-width="1.2"/>
+  <!-- Inner oval border (double line) -->
+  <ellipse cx="100" cy="100" rx="85" ry="81" fill="none" stroke="#1a1610" stroke-width="0.5"/>
+
+  <!-- "Bliss" script -->
+  <text x="100" y="90" 
+    font-family="'Cormorant Garamond', Georgia, serif" 
+    font-size="38" 
+    font-weight="400"
+    font-style="italic"
+    text-anchor="middle" 
+    fill="#1a1610"
+    letter-spacing="1">Bliss</text>
+
+  <!-- "point" script -->
+  <text x="100" y="124" 
+    font-family="'Cormorant Garamond', Georgia, serif" 
+    font-size="28"
+    font-weight="300"
+    font-style="italic"
+    text-anchor="middle" 
+    fill="#1a1610"
+    letter-spacing="2">point</text>
+
+  <!-- Divider line -->
+  <line x1="68" y1="135" x2="132" y2="135" stroke="#1a1610" stroke-width="0.6"/>
+
+  <!-- Heart -->
+  <text x="100" y="155" 
+    font-family="serif" 
+    font-size="14" 
+    text-anchor="middle" 
+    fill="#1a1610">♥</text>
+</svg>
